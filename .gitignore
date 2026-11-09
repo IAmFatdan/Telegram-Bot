@@ -2,3 +2,5 @@
 .venv/
 __pycache__/
 *.py[cod]
+stake_fixture.json
+stake_fixtures/
